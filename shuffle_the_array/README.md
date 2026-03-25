@@ -1,0 +1,1 @@
+Link: [Shuffle the array](https://leetcode.com/problems/shuffle-the-array/?envType=problem-list-v2&envId=dsa-linear-shoal-array-i)
